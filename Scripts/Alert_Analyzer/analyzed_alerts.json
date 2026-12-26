@@ -1,0 +1,50 @@
+[
+    {
+        "alert_id": 1,
+        "event_id": 4625,
+        "event_type": "Failed Login",
+        "source_ip": "192.168.1.10",
+        "failed_attempts": 15,
+        "severity": "HIGH",
+        "status": "Suspicious",
+        "priority": "CRITICAL",
+        "reason": "Multiple failed login attempts detected.",
+        "false_positive_analysis": "Suspicious activity - investigation required"
+    },
+    {
+        "alert_id": 2,
+        "event_id": 4624,
+        "event_type": "Successful Login",
+        "source_ip": "192.168.1.15",
+        "failed_attempts": 0,
+        "severity": "INFORMATIONAL",
+        "status": "Normal",
+        "priority": "LOW",
+        "reason": "No failed login attempts detected.",
+        "false_positive_analysis": "No suspicious indicator"
+    },
+    {
+        "alert_id": 3,
+        "event_id": 4625,
+        "event_type": "Failed Login",
+        "source_ip": "192.168.1.20",
+        "failed_attempts": 3,
+        "severity": "LOW",
+        "status": "Needs Review",
+        "priority": "MEDIUM",
+        "reason": "A small number of failed login attempts detected.",
+        "false_positive_analysis": "Potential false positive - manual review required"
+    },
+    {
+        "alert_id": 4,
+        "event_id": 4625,
+        "event_type": "Failed Login",
+        "source_ip": "192.168.1.30",
+        "failed_attempts": 8,
+        "severity": "MEDIUM",
+        "status": "Suspicious",
+        "priority": "HIGH",
+        "reason": "Repeated failed login attempts detected.",
+        "false_positive_analysis": "Suspicious activity - investigation required"
+    }
+]

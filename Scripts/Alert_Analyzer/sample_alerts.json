@@ -1,0 +1,31 @@
+
+[
+    {
+        "alert_id": 1,
+        "event_id": 4625,
+        "event_type": "Failed Login",
+        "source_ip": "192.168.1.10",
+        "failed_attempts": 15
+    },
+    {
+        "alert_id": 2,
+        "event_id": 4624,
+        "event_type": "Successful Login",
+        "source_ip": "192.168.1.15",
+        "failed_attempts": 0
+    },
+    {
+        "alert_id": 3,
+        "event_id": 4625,
+        "event_type": "Failed Login",
+        "source_ip": "192.168.1.20",
+        "failed_attempts": 3
+    },
+    {
+        "alert_id": 4,
+        "event_id": 4625,
+        "event_type": "Failed Login",
+        "source_ip": "192.168.1.30",
+        "failed_attempts": 8
+    }
+]

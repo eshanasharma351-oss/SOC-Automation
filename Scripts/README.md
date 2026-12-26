@@ -72,14 +72,3 @@ Each script has its own directory containing the source code, documentation, and
 
 These scripts are intended for educational purposes and authorized security testing. They use basic detection logic and should not be considered replacements for enterprise security tools or professional threat intelligence platforms.
 
-## Status
-
-This repository is a work in progress. Features, detection logic, and documentation will be updated as the tools develop.
-## Future Additions
-
-- **IOC Checker:** Add threat intelligence API integration and support for more IOC types.
-- **FIM Script:** Generate alerts when monitored files are created, modified, or deleted.
-- **Log Parser:** Support multiple log formats and detect repeated failed login attempts.
-- **Alert Analyzer:** Add severity-based classification, MITRE ATT&CK mapping, and improved false-positive analysis.
-- **Reporting:** Generate automated investigation reports in CSV or JSON format.
-- **Testing:** Add sample logs, test cases, and documented evidence for each script.
